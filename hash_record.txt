@@ -1,0 +1,24 @@
+Hash Record — Meta-Systems Design
+--------------------------------
+
+Files hashed:
+- index.pdf
+- background.pdf
+- about.pdf
+
+Hash algorithm:
+SHA-256
+
+Hash generation method:
+PowerShell Get-FileHash
+
+Date of hash generation:
+2025-12-15 (UTC)
+
+Source of PDFs:
+Generated from original HTML source files
+(index.html, background.html, about.html)
+used for public website publication.
+
+Purpose:
+Authorship verification and integrity record.
